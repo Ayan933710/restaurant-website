@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Dungeon : Tavern & Eatery</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="navbar">
+        <div class="logo">
+          <h1>The Dungeon : Tavern & Eatery</h1>
+        </div>
+        <div class="nav-links">
+          <a href="#home-section">Home</a>
+          <a href="#menu-section">Menu</a>
+          <a href="#restaurants-section">Outlets</a>
+          <a href="#events-section">Events</a>
+          <a href="#contact-section">Contact</a>
+        </div>
+      </div>
+    </header>
+    <main>
+      <div class="hero" id="home-section">
+        <div class="hero-text">
+          <h1>Welcome To</h1>
+          <h2>The Dungeon : Tavern & Eatery</h2>
+          <p>Experience the finest tavern and eatery in town!</p>
+          <button class="reserve-btn" id="openPopupBtn">Reserve a Table</button>
+        </div>
+      </div>
+
+      <section class="menu" id="menu-section">
+        <h2 class="section-title">Culinary Portfolio</h2>
+        <p class="section-subtitle">
+          Crafted with locally sourced, seasonal ingredients
+        </p>
+
+        <div class="menu-filter">
+          <button class="filter-btn active" onclick="filterMenu('all')">
+            All
+          </button>
+          <button class="filter-btn" onclick="filterMenu('starter')">
+            Starters
+          </button>
+          <button class="filter-btn" onclick="filterMenu('main')">Mains</button>
+          <button class="filter-btn" onclick="filterMenu('dessert')">
+            Desserts
+          </button>
+          <button class="filter-btn" onclick="filterMenu('beverage')">
+            Beverages
+          </button>
+        </div>
+
+        <div class="menu-grid" id="menuContainer"></div>
+      </section>
+
+      <section class="restaurants" id="restaurants-section">
+        <h2 class="section-title">Our Restaurants</h2>
+        <p class="section-subtitle">
+          Unique atmospheres, unified commitment to excellence
+        </p>
+
+        <div class="restaurant-grid">
+          <div class="restaurant-card">
+            <img
+              src="./assets/dungeon_downtown.png"
+              alt="Downtown Venue"
+              class="restaurant-img"
+            />
+            <div class="restaurant-info">
+              <h3>The Dungeon Downtown</h3>
+              <p>
+                A hidden stone portal in the heart of the concrete jungle. The
+                City Outpost serves as the perfect urban Safe Zone for weary
+                adventurers to trade stories, replenish their HP with boss-drop
+                delicacies, and launch late-night tavern crawls after a long day
+                of grinding.
+              </p>
+              <p><strong>Hours:</strong> Tue - Sun, 11 AM - 12 PM</p>
+            </div>
+          </div>
+          <div class="restaurant-card">
+            <img
+              src="./assets/dungeon_riverside.png"
+              alt="Riverside Venue"
+              class="restaurant-img"
+            />
+            <div class="restaurant-info">
+              <h3>The Dungeon Riverside</h3>
+              <p>
+                Cross the stone bridge into our flagship fortress. Offering a
+                grand, mist-shrouded escape from the everyday world, the
+                Riverside Stronghold is the ultimate Guild Hall for legendary
+                feasts, large party raids, and immersive waterfront dining under
+                the stars.
+              </p>
+              <p><strong>Hours:</strong> Daily, 11 AM - 12 PM</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="events" id="events-section">
+        <h2 class="section-title">Upcoming Events</h2>
+        <p class="section-subtitle">
+          Expand your palate with our exclusive culinary programming
+        </p>
+
+        <div class="events-grid">
+          <div class="event-card">
+            <div class="event-date">May 28, 2026 • Downtown</div>
+            <h3 class="event-title">Alchemist's Mixology Masterclass</h3>
+            <p class="event-desc">
+              An interactive, hands-on cocktail and mocktail brewing workshop.
+              Brew three of your own color-changing elixirs, smoking dry-ice
+              mana potions, and bubbling concoctions while snacking on
+              customized tavern charcuterie boards.
+            </p>
+          </div>
+          <div class="event-card">
+            <div class="event-date">June 5, 2026 • Riverside</div>
+            <h3 class="event-title">The Great Leviathan Feast</h3>
+            <p class="event-desc">
+              Diners are treated to an exclusive 5-course tasting menu featuring
+              exotic cuts like whole roasted catch, dragon-spiced skewers, and
+              rare dessert drops.
+            </p>
+          </div>
+          <div class="event-card">
+            <div class="event-date">June 18, 2026 • Downtown</div>
+            <h3 class="event-title">Cosplay Banquet</h3>
+            <p class="event-desc">
+              Don your finest armor, wizard robes, or adventuring gear for our
+              official Guild Assembly. Featuring live acoustic bardic music,
+              interactive fantasy trivia with epic prizes, and an
+              all-you-can-eat premium tavern buffet.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section class="contact" id="contact-section">
+        <h2 class="section-title">Contact Us</h2>
+        <p class="section-subtitle">
+          Have questions or want to make a reservation? Get in touch!
+        </p>
+        <div class="contact-container">
+          <div class="contact-message">
+            <form class="contact-form">
+              <input type="text" placeholder="Your Name" required />
+              <input type="email" placeholder="Your Email" required />
+              <textarea placeholder="Your Message" required></textarea>
+              <button type="submit">Send Message</button>
+            </form>
+          </div>
+          <div class="restro-map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d16705.347036846848!2d2.311941108918809!3d48.85900649770781!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66e1f06e2b70f%3A0x40b82c3688c9460!2sParis%2C%20France!5e0!3m2!1sen!2sin!4v1778783915022!5m2!1sen!2sin"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <div class="popup-overlay" id="popupOverlay">
+        <div class="popup-content">
+          <h2>Reserve a Table</h2>
+          <form class="reservation-form">
+            <input type="text" placeholder="Name" required />
+            <input type="email" placeholder="Email" required />
+            <input type="tel" placeholder="Phone Number" required />
+            <select name="Restaurant Location" required>
+              <option value="" disabled selected>Select Location</option>
+              <option value="downtown">Downtown</option>
+              <option value="riverside">Riverside</option>
+            </select>
+            <input type="date" required />
+            <input type="time" required />
+            <button type="submit">Book Reservation</button>
+          </form>
+          <button class="close-popup" id="closePopupBtn">&times;</button>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <div class="footer-content">
+        <p>&copy; 2026 The Dungeon : Tavern & Eatery. All rights reserved.</p>
+        <div class="social-links">
+          <a href="#"><i class="fa-brands fa-facebook"></i>Facebook</a>
+          <a href="#"><i class="fa-brands fa-instagram"></i>Instagram</a>
+          <a href="#"><i class="fa-brands fa-twitter"></i>Twitter</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>
