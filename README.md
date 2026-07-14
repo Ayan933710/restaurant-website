@@ -44,4 +44,4 @@ Here is a glance at the immersive visual interface of the platform:
 To review the code implementation or host this interface locally on your machine, clone this repository and open the main `index.html` file:
 
 ```bash
-git clone [https://github.com/narayan-shaw/Restaurant-Website.git](https://github.com/narayan-shaw/Restaurant-Website.git)
+git clone [https://github.com/Ayan933710/restaurant-website.git](https://github.com/Ayan933710/restaurant-website.git)
